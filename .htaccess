@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^swagbucks\.go/?$ "https://www.swagbucks.com/p/register?rb=MZkXcPc6Ue034rfY&rp=1" [R=302,L,NE]
